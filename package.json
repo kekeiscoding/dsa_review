@@ -1,0 +1,11 @@
+{
+  "name": "dsa-review",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive C and data structures review covering Units 3–8.",
+  "scripts": {
+    "check": "node scripts/check.cjs",
+    "start": "node preview.cjs",
+    "test:c": "node verify.cjs"
+  }
+}
